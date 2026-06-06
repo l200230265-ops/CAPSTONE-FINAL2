@@ -239,7 +239,7 @@ function ReportPage({ onSubmit, onBack }) {
                 >
                   <option value="">Pilih kategori laporan</option>
                   <option value="Infrastruktur">Infrastruktur</option>
-                  <option value="Kebersihan">Kebersihan</option>
+                  <option value="Lingkungan">Lingkungan</option>
                   <option value="Keamanan">Keamanan</option>
                   <option value="Layanan Publik">Layanan Publik</option>
                   <option value="Lainnya">Lainnya</option>
